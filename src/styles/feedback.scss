@@ -45,12 +45,20 @@ $spacing-mobile: map.merge(
 /* Which classes to generate */
 $pad-sides: (
   /* all sides */ "p": null,
-  /* x-axis */ "px": ("left", "right"),
-  /* y-axis */ "py": ("top", "bottom"),
+  /* x-axis */
+  "px": (
+    "left",
+    "right",
+  ),
+  /* y-axis */
+  "py": (
+    "top",
+    "bottom",
+  ),
   "pt": ("top"),
   "pr": ("right"),
   "pb": ("bottom"),
-  "pl": ("left")
+  "pl": ("left"),
 );
 
 /* Helper to emit padding props for any side(s) */
